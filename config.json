@@ -1,0 +1,42 @@
+{
+  "log_file": "logs/checker.log",
+  "baseline_dir": "data/baselines",
+  "report_dir": "data/reports",
+  "risk_weights": {
+    "path_suspicious": 5,
+    "unsigned": 4,
+    "nonexistent_path": 6,
+    "wmi_subscription": 9,
+    "new_entry": 3,
+    "system_account": 2
+  },
+  "suspicious_paths": [
+    "\\Temp\\",
+    "\\AppData\\",
+    "\\Public\\",
+    "\\Downloads\\",
+    "\\ProgramData\\Temp\\"
+  ],
+  "startup_folders": [
+    "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+  ],
+  "registry_run_keys": [
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce"
+    },
+    {
+      "hive": "HKCU",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run"
+    },
+    {
+      "hive": "HKCU",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce"
+    }
+  ],
+  "risk_threshold": 3
+}
